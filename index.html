@@ -160,6 +160,9 @@
     .soc a { flex: 1; display: grid; place-items: center; height: 36px; border-radius: 10px; color: var(--mut); transition: color .2s, background .2s; }
     .soc a:hover { color: #fff; background: linear-gradient(135deg, rgba(124,58,237,.35), rgba(8,145,178,.3)); }
     .soc svg { width: 16px; height: 16px; fill: currentColor; }
+    .soc-c { gap: 10px; margin-top: 28px; flex-wrap: wrap; }
+    .soc-c a { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; }
+    .soc-c svg { width: 18px; height: 18px; }
 
     /* ── Status bar ── */
     .status {
@@ -759,6 +762,7 @@
             <h2 class="big">Let's build<br />something <span class="gt">real.</span></h2>
             <p class="lead">Internships, freelance work, or just a good idea. My inbox is open and I reply fast.</p>
             <a class="mail" href="mailto:tiwarimanav118@gmail.com">tiwarimanav118@gmail.com <svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <div class="soc soc-c" id="socC" aria-label="Social links"></div>
           </div>
           <div class="term" data-r style="--d:2">
             <div class="term-top"><div class="dots"><i></i><i></i><i></i></div>manav@delhi: ~/contact.sh</div>
@@ -980,8 +984,10 @@
         `<span class="s">*</span> <span class="n">${c.h}</span>${c.ref ? ` <span class="p">(${c.ref})</span>` : ""} ${c.title}\n<span class="s">|</span>   <span class="c">${c.t} · ${c.body}</span>`).join("\n<span class='s'>|</span>\n")).join("\n\n\n");
 
     /* ════════ Socials ════════ */
-    $("#soc").innerHTML = DATA.socials.map(([n, u, d]) =>
+    const socHTML = DATA.socials.map(([n, u, d]) =>
       `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}" title="${n}"><svg viewBox="0 0 24 24"><path d="${d}"/></svg></a>`).join("");
+    $("#soc").innerHTML = socHTML;
+    $("#socC").innerHTML = socHTML;
 
     /* ════════ Preview / Source toggles ════════ */
     $$("[data-seg]").forEach((seg) => {
