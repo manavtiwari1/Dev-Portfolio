@@ -2,8 +2,12 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
+  "redirects": [
+    { "source": "/manav/:path*", "destination": "/", "permanent": true },
+    { "source": "/v2", "destination": "/", "permanent": true },
+    { "source": "/admin", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/admin", "destination": "/admin.html" },
-    { "source": "/(.*)", "destination": "/manav3d.html" }
+    { "source": "/((?!Photos/|assets/|manifest.json).*)", "destination": "/index.html" }
   ]
 }

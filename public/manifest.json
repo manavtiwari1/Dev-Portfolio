@@ -1,12 +1,12 @@
 {
   "name": "Manav Tiwari — Portfolio",
   "short_name": "Manav.dev",
-  "description": "Full Stack Developer · AI · Cloud · Data",
+  "description": "Full Stack Developer building AI products",
   "start_url": "/",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#03090b",
-  "theme_color": "#00e5ff",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#818CF8",
   "lang": "en",
   "icons": [
     {
@@ -22,6 +22,10 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["portfolio", "developer", "technology"],
+  "categories": [
+    "portfolio",
+    "developer",
+    "technology"
+  ],
   "screenshots": []
 }
