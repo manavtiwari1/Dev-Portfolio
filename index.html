@@ -160,7 +160,7 @@
     .soc a { flex: 1; display: grid; place-items: center; height: 36px; border-radius: 10px; color: var(--mut); transition: color .2s, background .2s; }
     .soc a:hover { color: #fff; background: linear-gradient(135deg, rgba(124,58,237,.35), rgba(8,145,178,.3)); }
     .soc svg { width: 16px; height: 16px; fill: currentColor; }
-    .soc-c { gap: 10px; margin-top: 28px; flex-wrap: wrap; }
+    .soc-c { display: none; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
     .soc-c a { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; }
     .soc-c svg { width: 18px; height: 18px; }
 
@@ -527,6 +527,7 @@
     @media (max-width: 920px) {
       :root { --side: 0px; }
       .side { display: none; }
+      .soc-c { display: flex; }
       .mtop {
         display: flex; position: sticky; top: 0; z-index: 50; justify-content: space-between; align-items: center;
         padding: 12px 18px; background: rgba(0,0,0,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
